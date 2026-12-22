@@ -1,6 +1,7 @@
 def mean(elements:list):
 
-    """ Return the average. """
+    """ Return the average. 
+        return 0 if the list is empty """
 
     if len(elements) !=0:
         return round(float(sum(elements)/len(elements)), 2)
