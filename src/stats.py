@@ -1,6 +1,7 @@
 def mean(elements:list):
     if len(elements) !=0:
-        return round((sum(elements)/len(elements)), 2)
+        return round(float(sum(elements)/len(elements)), 2)
+
     else: return 0
 
 print(mean([1, 2, 3, 4, 5]))
